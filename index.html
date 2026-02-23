@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Proyecto Multimedia</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header class="hero">
+    <h1>Proyecto Multimedia Digital</h1>
+    <p>Texto • Imagen • Animación • Audio</p>
+</header>
+
+<nav>
+    <a href="#texto">Texto</a>
+    <a href="#imagen">Imagen</a>
+    <a href="#animacion">Animación</a>
+    <a href="#audio">Audio</a>
+    <a href="memoriaTecnica.html">Memoria Técnica</a>
+</nav>
+
+<section id="texto" class="card">
+<h2>1. Texto</h2>
+<h3>Representación del texto: de binario a pantalla</h3>
+<p>
+El texto dentro de una computadora se representa inicialmente en forma binaria, es decir, mediante combinaciones de 0 y 1. Cada letra, número o símbolo se codifica utilizando estándares como ASCII o Unicode. Por ejemplo, la letra “A” se representa en código ASCII como 01000001 en sistema binario.
+</p>
+<p>
+    El proceso completo ocurre en varias etapas. Primero, el usuario escribe un carácter. Luego, el sistema lo convierte a su representación binaria. Posteriormente, el sistema operativo interpreta ese código y lo asocia a una tipografía determinada. Finalmente, la tarjeta gráfica transforma esa información en píxeles que se iluminan en la pantalla, permitiendo que el texto sea visible.
+</p>
+<p>De esta manera, un simple carácter pasa por un proceso de codificación digital antes de visualizarse.</p>
+
+<h3>Procesos aplicados al texto y compresión</h3>
+<p>
+El texto digital puede someterse a distintos procesos como codificación, compresión y conversión de formato.
+En clase se explicó la compresión sin pérdida, la cual reduce el tamaño del archivo sin eliminar información. Este tipo de compresión funciona detectando patrones repetitivos dentro del texto y reemplazándolos por representaciones más cortas.
+</p>
+
+<p>
+    En el ejercicio práctico realizado, se utilizó un texto con repeticiones para observar cómo su tamaño disminuía al aplicarle compresión. Esto permitió comprender que entre mayor repetición tenga un archivo, mayor será la eficiencia de compresión.
+</p>
+
+<h3>Uso del texto para generar una imagen artística</h3>
+<p>
+    El texto también puede utilizarse para crear imágenes mediante técnicas como el arte ASCII. En este método, los caracteres se organizan estratégicamente para formar figuras visuales.
+Los caracteres más densos (como # o @) representan zonas oscuras, mientras que los más simples (como puntos o espacios) representan zonas claras. De esta manera, el texto deja de ser únicamente información escrita y se convierte en una representación visual artística.
+</p>
+
+<h3>Ejemplo de imagen:</h3>
+<img src="img/imagenBinaria.png">
+</section>
+
+<section id="imagen" class="card">
+<h2>2. Imagen</h2>
+
+<h3>¿Qué es una imagen digital?</h3>
+<p>Una imagen digital es una representación numérica de una imagen real. Está formada por una matriz de píxeles organizados en filas y columnas. Cada píxel contiene información sobre su color o intensidad.</p>
+<p>Por ejemplo, una imagen de 800 × 600 píxeles contiene 480,000 puntos individuales que, al observarse en conjunto, forman la imagen completa.</p>
+
+<h3>Escala de grises y modelos de color</h3>
+<h3>Escala de grises</h3>
+<p>En la escala de grises, cada píxel tiene un valor entre 0 y 255:</p>
+<ul>
+    <li>0 representa el negro.</li>
+    <li>255 representa el blanco.</li>
+    <li>Los valores intermedios representan distintos tonos de gris.</li>
+</ul>
+<h3>Ejemplo de Imagen:</h3>
+<img src="img/imagenEscalaGrises.png">
+
+<h3>Modelo RGB</h3>
+<p>El modelo RGB está compuesto por tres canales:</p>
+<ul>
+    <li>Rojo (RED)</li>
+    <li>Verde (GREEN)</li>
+    <li>Azul (BLUE)</li>
+</ul>
+<p>Cada canal puede tomar valores entre 0 y 255. Al combinar diferentes intensidades de estos tres colores, se generan millones de colores distintos. Este modelo se utiliza en pantallas y dispositivos digitales.</p>
+<h3>Ejemplo de Imagen:</h3>
+<img src="img/imagenRgb.jpg">
+
+<h3>Modelo CMYK</h3>
+<p>El modelo CMYK está compuesto:</p>
+<ul>
+    <li>Cyan</li>
+    <li>Magenta</li>
+    <li>Yellow</li>
+    <li>Key (negro)</li>
+</ul>
+<p>Se utiliza principalmente en impresión, ya que funciona mediante la absorción de luz en el papel.</p>
+<h3>Ejemplo de Imagen:</h3>
+<img src="img/imagenCmyk.png">
+
+<h3>Diferencias entre mapa de bits y vectorial</h3>
+<p>Las imágenes de mapa de bits están formadas por píxeles. Si se amplían demasiado, pierden calidad y se ven pixeladas. Son ideales para fotografías.
+Las imágenes vectoriales están formadas por ecuaciones matemáticas. No pierden calidad al ampliarse y son ideales para logotipos, ilustraciones y gráficos.</p>
+<h3>Ejemplo de Imagen:</h3>
+<img src="img/imagenVectorial.png">
+
+<p>
+Las imágenes bitmap pierden calidad al escalarse.
+Las vectoriales no pierden calidad.
+</p>
+
+<h3>Capas y generación de colores</h3>
+<p>En el modelo RGB, una imagen está compuesta por tres capas principales (Rojo, Verde y Azul). Cada píxel combina valores de estas tres capas para generar el color final.
+En el modelo CMYK, existen cuatro capas.</p>
+<h3>Principio físico de captura de imagen</h3>
+<p>La captura de una imagen se basa en la detección de luz, la cual forma parte del espectro electromagnético. La luz visible se refleja en los objetos, entra al lente de la cámara y llega a un sensor digital.
+El sensor convierte la luz en señales eléctricas que posteriormente se transforman en datos digitales, generando la imagen.</p>
+</section>
+
+<section id="animacion" class="card">
+<h2>3. Animación</h2>
+<h3>Animación cuadro por cuadro</h3>
+<p>
+La animación cuadro por cuadro consiste en dibujar cada imagen individualmente. Cuando los cuadros se reproducen rápidamente (24 o 30 por segundo), el cerebro percibe movimiento continuo.
+Esta técnica se utiliza en animación tradicional y digital.
+</p>
+<h3>Procesamiento en OpenToonz</h3>
+<p>OpenToonz es un software de animación 2D que permite crear secuencias cuadro por cuadro, administrar capas y ajustar tiempos en una línea de tiempo.
+En este programa se pueden dibujar los fotogramas, organizarlos y aplicar efectos.</p>
+<h3>Elaboración paso a paso</h3>
+<ol>
+    <li>Crear nuevo proyecto.</li>
+    <li>Definir resolución.</li>
+    <li>Dibujar el primer fotograma.</li>
+    <li>Activar la herramienta "Papel cebolla".</li>
+    <li>Dibujar el siguiente cuadro tomando como referencia el anterior.</li>
+    <li>Repetir el proceso hasta completar la animación.</li>
+    <li>Ajustar la velocidad en la linea de tiempo.</li>
+</ol>
+<p>La herramienta “papel cebolla” permite visualizar el dibujo anterior de forma semitransparente para mantener continuidad en el movimiento.</p>
+<h3>Exportación en formato MP4</h3>
+<p>Para exportar la animación en formato MP4 es necesario tener instalado FFmpeg, ya que el programa lo utiliza para generar el archivo final de video.
+El proceso consiste en ir al menú de renderizado, seleccionar el formato MP4 y exportar el archivo.</p>
+<h3>Animación 1</h3>
+<video controls>
+<source src="videos/OssielRuiz_ACT3.mp4" type="video/mp4">
+</video>
+
+<h3>Animación 2</h3>
+<video controls>
+<source src="videos/OssielRuiz_ACT4.mp4" type="video/mp4">
+</video>
+</section>
+
+<section id="audio" class="card">
+<h2>4. Audio</h2>
+<h3>Captura y procesamiento digital del sonido</h3>
+<p>
+El sonido es una onda mecánica que viaja aproximadamente a 343 metros por segundo en el aire.
+</p>
+<p>El proceso digital ocurre de la siguiente manera:</p>
+<ol>
+    <li>El micrófono capta las vibraciones del aire.</li>
+    <li>Se genera una señal eléctrica analógica.</li>
+    <li>Un convertidor análogico-digital realiza el muestreo.</li>
+    <li>Se cuantifican las muestras.</li>
+    <li>Se almacena el archivo en formato digital, como WAV.</li>
+</ol>
+<p>En Audacity, la forma de onda muestra gráficamente la amplitud del sonido en función del tiempo.</p>
+<h3>Aplicación de los cinco filtros para mejorar la voz</h3>
+<p>Procedimiento:</p>
+<ol>
+    <li>Grabar la voz.</li>
+    <li>Seleccionar toda la pista.</li>
+    <li>Aplicar los siguientes efectos:
+        <ul>
+            <li>Reducción de ruido.</li>
+            <li>Ecualización.</li>
+            <li>Compresor.</li>
+            <li>Filtro pasa altas.</li>
+        </ul>
+    </li>
+    <li>Exportar el archivo en formato WAV.</li>
+</ol>
+
+<h3>Voz Original</h3>
+<audio controls>
+<source src="audio/actividadMultimedia.mp3" type="audio/mpeg">
+</audio>
+
+<h3>Voz Mejorada</h3>
+<audio controls>
+<source src="audio/actividadMultimediaMejorado.mp3" type="audio/mpeg">
+</audio>
+</section>
+
+<footer>
+<p>© 2026 Proyecto Multimedia | Ingeniería en Sistemas</p>
+<p>Autor: Ossiel Osais Ruiz Ortiz</p>
+
+</footer>
+
+</body>
+</html>
+
